@@ -1,0 +1,17 @@
+﻿<Project Sdk="Aspire.AppHost.Sdk/13.1.0">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <PackAsTool>true</PackAsTool>
+    <UserSecretsId>apphost-a4b48d829af32fe43c3c0ee05f7084d61bc054c050e8bf42a0cc7cb30d089821</UserSecretsId>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\ProductGripcClient\ProductGripcClient.csproj" />
+    <ProjectReference Include="..\ProductGrpcServer\ProductGrpcServer.csproj" />
+  </ItemGroup>
+
+</Project>

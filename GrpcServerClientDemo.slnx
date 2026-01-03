@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/AspireHost/">
+    <Project Path="AspireHost/apphost.csproj" />
+  </Folder>
+  <Project Path="ProductGripcClient/ProductGripcClient.csproj" />
+  <Project Path="ProductGrpcServer/ProductGrpcServer.csproj" />
+  <Project Path="ProtoFiles/ProtoFiles.csproj" />
+</Solution>

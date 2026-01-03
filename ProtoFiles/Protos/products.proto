@@ -1,0 +1,61 @@
+syntax = "proto3";
+
+option csharp_namespace = "ProductGrpcServer";
+
+package products;
+
+// The product service definition.
+service ProductRpc {
+  // Create a product
+  rpc CreateProductGrpc (CreateProductGrpcRequest) returns (ProductGrpcResponse);
+  
+  // get a product by id
+  rpc GetProductByIdGrpc(GetProductByIdGrpcRequest) returns (ProductGrpcResponse);
+  
+  // list all products
+  rpc ListGetProductGrpc(ListProductGrpcRequest) returns (ListProductGrpcResponse);
+  
+  // update a product
+  rpc UpdateProductGrpc(UpdateProductGrpcRequest) returns (ProductGrpcResponse);
+  
+  // delete a products
+  rpc DeleteProductGrpc(GetProductByIdGrpcRequest) returns (ProductGrpcResponse);
+}
+
+// The request message containing create product request.
+message CreateProductGrpcRequest {
+  string name = 1;
+  double price = 2;
+}
+
+// The response message containing the product details.
+message ProductGrpcResponse {
+	int32 id = 1;
+	string name = 2;
+	double price = 3;
+	string created_at = 4;
+	bool success = 5;
+	string error = 6;
+}
+
+// The request message containing product id.
+message GetProductByIdGrpcRequest {
+  int32 id = 1;
+}
+
+// The request message containing empty request body.
+message ListProductGrpcRequest {
+}
+
+// The response message containing the product details.
+message ListProductGrpcResponse {
+	bool success = 1;
+	string error = 2;
+	repeated ProductGrpcResponse products = 3;
+}
+
+// The request message containing product price.
+message UpdateProductGrpcRequest {
+  int32 id = 1;
+  double price = 2;
+}

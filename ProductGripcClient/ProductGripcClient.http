@@ -1,0 +1,15 @@
+@ProductGripcClient_HostAddress = http://localhost:5045
+
+GET {{ProductGripcClient_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
+POST {{ProductGripcClient_HostAddress}}/products/
+Accept: application/json
+Content-Type: application/json
+
+{
+    "name": "Http pr1",
+    "price":2300
+}
+###
